@@ -86,6 +86,15 @@
 
 ---
 
+## 效果对比截图（基线对照 vs 「汐屿」成品）
+
+| 视口 | 原样基线（1:1 复刻对照） | 「汐屿」最终成品 |
+|---|---|---|
+| **桌面端** | ![原样桌面端](./screenshots/baseline-desktop.jpg) | ![汐屿桌面端](./screenshots/final-desktop.jpg) |
+| **手机端** | ![原样手机端](./screenshots/baseline-mobile.png) | ![汐屿手机端](./screenshots/final-mobile.jpg) |
+
+---
+
 ## 本地运行与构建
 
 ```bash
@@ -103,4 +112,4 @@ npm run build
 
 - [ ] 替换 3 个第三方媒体外链为自有/商用授权素材
 - [ ] 为导航锚点（`#about`、`#features`、`#what-you-get`、`#pricing`）、`/auth` 与邮箱订阅表单接入真实页面与接口
-- [ ] 补充桌面端与手机端成品截图到文档中
+- [x] 补充桌面端与手机端原样及成品截图（共 4 张）到文档中
